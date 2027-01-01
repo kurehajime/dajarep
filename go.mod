@@ -5,7 +5,7 @@ go 1.25.0
 require (
 	github.com/ikawaha/kagome-dict/ipa v1.2.6
 	github.com/ikawaha/kagome/v2 v2.10.3
-	golang.org/x/text v0.37.0
+	golang.org/x/text v0.39.0
 )
 
 require (
